@@ -158,4 +158,4 @@ One of the key challenges during implementation was tracking how registers get o
 
 Acknowledgment
 
-Parts of this documentation (`README.md`), including structural formatting and draft explanations for the theoretical analysis questions, were prepared and refined with the assistance of an AI tool (Google Gemini). All assembly source code (`src/numeric_inspector.asm`) was verified, assembled, debugged, and tested directly in the SASM IDE.
+Parts of this documentation (`README.md`), including structural formatting and draft explanations for the theoretical analysis questions, were prepared and refined with the assistance of an AI tool. All assembly source code (`src/numeric_inspector.asm`) was verified, assembled, debugged, and tested directly in the SASM IDE.
