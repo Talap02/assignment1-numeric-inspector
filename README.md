@@ -1,6 +1,6 @@
 # assignment1-numeric-inspector
 
-# Assignment 1: Assembly Basics, Data Representation, and NASM Syntax
+# Assignment 1
 
 ## A. Project Overview
 This project implements the **Numeric Data Inspector** (`numeric_inspector.asm`), an x86-64 assembly program written in NASM (Intel syntax) using the SASM IDE. The assignment explores low-level computer architecture fundamentals, including how integers of varying bit-widths are stored in memory, how data moves between CPU registers and RAM, and how signed and unsigned integer arithmetic operates at the hardware level.
