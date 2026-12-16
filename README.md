@@ -35,10 +35,10 @@ The entry point is defined using `global main` followed by the `main:` label. Th
 
 ### Declared Data Types, Sizes, and Directives
 In NASM, data definition directives allocate specific byte widths in `.data`:
-* **`db` (Define Byte):** Allocates **1 byte (8 bits)** — used for `byte_value` (`0x2A`).
-* **`dw` (Define Word):** Allocates **2 bytes (16 bits)** — used for `word_value` (`0x1234`).
-* **`dd` (Define Doubleword):** Allocates **4 bytes (32 bits)** — used for `dword_value` (`0x12345678`).
-* **`dq` (Define Quadword):** Allocates **8 bytes (64 bits)** — used for `qword_value` (`0x1122334455667788`), `first_number` (`125`), `second_number` (`8`), and `signed_number` (`-37`).
+* **`db` (Define Byte):** Allocates **1 byte (8 bits)** is used for `byte_value` (`0x2A`).
+* **`dw` (Define Word):** Allocates **2 bytes (16 bits)** is used for `word_value` (`0x1234`).
+* **`dd` (Define Doubleword):** Allocates **4 bytes (32 bits)** is used for `dword_value` (`0x12345678`).
+* **`dq` (Define Quadword):** Allocates **8 bytes (64 bits)** is used for `qword_value` (`0x1122334455667788`), `first_number` (`125`), `second_number` (`8`), and `signed_number` (`-37`).
 
 **Variables vs. Constants in NASM:** A variable (declared with `db`, `dw`, `dd`, `dq`, or `resq`) represents a memory address whose contents can be read and modified during execution. A constant (defined with `equ`, such as `MULTIPLIER equ 3`) is a compile-time text/numeric substitution handled by the assembler; it occupies no runtime memory and cannot be altered while the program runs.
 
