@@ -19,7 +19,7 @@ The program declares initialized variables of different sizes (`byte`, `word`, `
 
 ### NASM Program Sections
 1. **`section .data`:** Stores initialized global variables and constants whose values are known at compile time. In this program, it holds `byte_value`, `word_value`, `dword_value`, `qword_value`, `first_number`, `second_number`, `signed_number`, and the symbolic constant `MULTIPLIER`.
-2. **`section .bss` (Block Started by Symbol):** Reserves memory space for uninitialized variables that are populated during runtime. Using `.bss` keeps the compiled executable file small because the binary only records the required size rather than storing zero-filled bytes. Here, `resq 1` reserves 8-byte (quadword) slots for copied values and arithmetic outputs.
+2. **`section .bss`:** Reserves memory space for uninitialized variables that are populated during runtime. Using `.bss` keeps the compiled executable file small because the binary only records the required size rather than storing zero-filled bytes. Here, `resq 1` reserves 8-byte (quadword) slots for copied values and arithmetic outputs.
 3. **`section .text`:** Contains the executable machine instructions of the program.
 
 ### Program Entry Point
@@ -27,7 +27,7 @@ The entry point is defined using `global main` followed by the `main:` label. Th
 
 ### Role of Registers and Memory
 * **CPU Registers:** High-speed storage locations built directly into the processor core (`RAX`, `RBX`, `RCX`, `RDX`, `RSI`, `RDI`, etc.). Arithmetic and logic operations require at least one operand to reside in a register, and x86-64 does not allow direct memory-to-memory data transfers in a single `MOV` instruction.
-* **Memory (RAM):** Larger, addressable storage outside the CPU core where program variables reside. Values must be loaded from memory into registers before processing and written back to memory afterward.
+* **RAM:** Larger, addressable storage outside the CPU core where program variables reside. Values must be loaded from memory into registers before processing and written back to memory afterward.
 
 ---
 
@@ -54,9 +54,9 @@ For `qword_value dq 0x1122334455667788`, the 8 bytes are stored sequentially in 
 ### Answers to Theoretical Questions
 
 1. **Difference between binary, decimal, and hexadecimal number systems:**
-   * **Decimal (Base-10):** Uses ten digits (`0–9`), where each position represents a power of $10$. It is the standard human counting system.
-   * **Binary (Base-2):** Uses two digits (`0` and `1`), where each bit represents a power of $2$. Digital computers operate natively in binary because hardware transistors represent two stable voltage states (off/on).
-   * **Hexadecimal (Base-16):** Uses sixteen symbols (`0–9` and `A–F`), where each digit represents a power of $16$. Because $16 = 2^4$, one hexadecimal digit maps cleanly to exactly 4 bits (a nibble), making it a compact, human-readable shorthand for binary addresses and machine data.
+   * **Decimal:** Uses ten digits (`0–9`), where each position represents a power of $10$. It is the standard human counting system.
+   * **Binary:** Uses two digits (`0` and `1`), where each bit represents a power of $2$. Digital computers operate natively in binary because hardware transistors represent two stable voltage states (off/on).
+   * **Hexadecimal:** Uses sixteen symbols (`0–9` and `A–F`), where each digit represents a power of $16$. Because $16 = 2^4$, one hexadecimal digit maps cleanly to exactly 4 bits (a nibble), making it a compact, human-readable shorthand for binary addresses and machine data.
 
 2. **Convert `42` from decimal to binary and hexadecimal:**
    * **Decimal:** $42_{10}$
