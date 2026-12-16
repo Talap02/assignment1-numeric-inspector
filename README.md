@@ -54,9 +54,9 @@ For `qword_value dq 0x1122334455667788`, the 8 bytes are stored sequentially in 
 ### Answers to Theoretical Questions
 
 1. **Difference between binary, decimal, and hexadecimal number systems:**
-   * **Decimal:** Uses ten digits (`0–9`), where each position represents a power of $10$. It is the standard human counting system.
+   * **Decimal:** Uses ten digits (`0–9`), where each position represents a power of $10$.
    * **Binary:** Uses two digits (`0` and `1`), where each bit represents a power of $2$. Digital computers operate natively in binary because hardware transistors represent two stable voltage states (off/on).
-   * **Hexadecimal:** Uses sixteen symbols (`0–9` and `A–F`), where each digit represents a power of $16$. Because $16 = 2^4$, one hexadecimal digit maps cleanly to exactly 4 bits (a nibble), making it a compact, human-readable shorthand for binary addresses and machine data.
+   * **Hexadecimal:** Uses sixteen symbols (`0–9` and `A–F`), where each digit represents a power of $16$. One hexadecimal digit maps cleanly to exactly 4 bits (a nibble), making it a compact, human-readable shorthand for binary addresses and machine data.
 
 2. **Convert `42` from decimal to binary and hexadecimal:**
    * **Decimal:** $42_{10}$
