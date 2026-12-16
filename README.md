@@ -123,13 +123,13 @@ For `qword_value dq 0x1122334455667788`, the 8 bytes are stored sequentially in 
 ### Debugger Screenshots
 
 1. **Register Inspection After Data Transfer (Part B, Task 1):**
-   ![Register values after loading variables](docs/screenshots/01_registers_load.png)
+   ![Register values after loading variables](https://github.com/Talap02/assignment1-numeric-inspector/blob/main/src/docs/screenshots/01_registers_load.png)
 
 2. **Memory Inspection of Saved Variables in `.bss` (Part B, Task 2):**
-   ![Saved variables in BSS memory](docs/screenshots/02_memory_saved.png)
+   ![Saved variables in BSS memory]([docs/screenshots/02_memory_saved.png](https://github.com/Talap02/assignment1-numeric-inspector/blob/main/src/docs/screenshots/02_memory_saved.png))
 
 3. **Arithmetic Results & Final Register State (Part C & D):**
-   ![Arithmetic results in memory and final registers](docs/screenshots/03_arithmetic_results.png)
+   ![Arithmetic results in memory and final registers]([docs/screenshots/03_arithmetic_results.png](https://github.com/Talap02/assignment1-numeric-inspector/blob/main/src/docs/screenshots/03_arithmetic_results.png))
 
 ---
 
