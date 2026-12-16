@@ -150,7 +150,7 @@ For `qword_value dq 0x1122334455667788`, the 8 bytes are stored sequentially in 
 
 F. Reflection
 
-Completing this assignment provided practical insight into how high-level abstractions like typed variables and arithmetic expressions translate directly into hardware operations. Working in NASM demonstrated that the CPU does not inherently enforce variable types; instead, the programmer must explicitly manage bit widths, choose between zero-extending (`MOVZX`) and standard (`MOV`) transfers, and respect strict architectural conventions—such as clearing `RDX` before executing an unsigned 64-bit `DIV` instruction.
+Completing this assignment provided practical insight into how high-level abstractions like typed variables and arithmetic expressions translate directly into hardware operations. Working in NASM demonstrated that the CPU does not inherently enforce variable types; instead, I must explicitly manage bit widths, choose between zero-extending and standard transfers, and respect strict architectural conventions.
 
 One of the key challenges during implementation was tracking how registers get overwritten across consecutive arithmetic blocks and configuring the SASM debugger's memory watch window to display 64-bit signed and unsigned integers in readable decimal formats. Unlike high-level languages that automatically allocate registers, manage stack frames, and handle type conversions behind the scenes, assembly programming requires deliberate planning of every data movement between RAM and CPU registers, reinforcing a much clearer understanding of memory layout and processor execution.
 
@@ -158,4 +158,4 @@ One of the key challenges during implementation was tracking how registers get o
 
 Acknowledgment
 
-Parts of this documentation (`README.md`), including structural formatting and draft explanations for the theoretical analysis questions, were prepared and refined with the assistance of an AI tool. All assembly source code (`src/numeric_inspector.asm`) was verified, assembled, debugged, and tested directly in the SASM IDE.
+Parts of this documentation (`README.md`), including structural formatting and draft explanations for the theoretical analysis questions, were refined with the assistance of an AI tool. All assembly source code (`src/numeric_inspector.asm`) was verified, assembled, debugged, and tested directly in the SASM IDE manually with AI assistant tool turned off, but source codes were tested and checked by AI tools for any mistakes.
